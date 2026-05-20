@@ -1,0 +1,1479 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Bondhon Holidays — Your Trusted Travel Partner, Dhaka, Bangladesh</title>
+  <meta name="description"
+    content="Bondhon Holidays offers Pakistan tours, Umrah packages, and premium holiday experiences. Budget-friendly, trusted travel partner based in Dhaka, Bangladesh." />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet" />
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "inverse-surface": "#e3e4ce",
+            "surface-container": "#1f2113",
+            "surface-container-highest": "#343627",
+            "primary-fixed": "#CFFF00",
+            "on-error": "#690005",
+            "tertiary": "#ffffff",
+            "on-secondary-fixed": "#191c1b",
+            "surface": "#121408",
+            "background": "#121408",
+            "surface-tint": "#CFFF00",
+            "glass-border": "rgba(207, 255, 0, 0.2)",
+            "inverse-primary": "#576500",
+            "primary-container": "#CFFF00",
+            "secondary-container": "#464a48",
+            "on-surface-variant": "#c6c9ab",
+            "secondary": "#c4c7c5",
+            "tertiary-container": "#e1e3e1",
+            "outline-variant": "#454932",
+            "error-container": "#93000a",
+            "surface-dim": "#121408",
+            "on-primary-container": "#5c6b00",
+            "outline": "#909378",
+            "on-tertiary-container": "#626563",
+            "on-secondary": "#2e3130",
+            "on-primary-fixed-variant": "#414c00",
+            "surface-container-high": "#292b1d",
+            "glass-fill": "rgba(20, 23, 22, 0.6)",
+            "secondary-fixed": "#e1e3e0",
+            "neon-glow": "rgba(207, 255, 0, 0.15)",
+            "muted-text": "#8E918F",
+            "on-error-container": "#ffdad6",
+            "surface-container-low": "#1b1d10",
+            "on-primary-fixed": "#191e00",
+            "surface-container-lowest": "#0d0f04",
+            "on-tertiary": "#2e3130",
+            "on-secondary-container": "#b6b9b7",
+            "inverse-on-surface": "#303223",
+            "surface-variant": "#343627",
+            "on-surface": "#e3e4ce",
+            "surface-bright": "#383a2b",
+            "primary": "#ffffff",
+            "on-primary": "#2c3400",
+            "on-background": "#e3e4ce"
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"
+          },
+          fontFamily: {
+            "body-lg": ["Inter"], "body-md": ["Inter"],
+            "headline-lg": ["Playfair Display"], "headline-md": ["Playfair Display"],
+            "headline-lg-mobile": ["Playfair Display"], "label-caps": ["Inter"],
+            "headline-xl": ["Playfair Display"], "button-text": ["Inter"]
+          },
+          fontSize: {
+            "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+            "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "700" }],
+            "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+            "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+            "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "700" }],
+            "headline-xl": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "button-text": ["14px", { "lineHeight": "1.0", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+
+    .glass-card {
+      background: rgba(20, 23, 22, 0.6);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(207, 255, 0, 0.1);
+    }
+
+    .glass-card-white {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .neon-glow:hover {
+      box-shadow: 0 0 24px rgba(207, 255, 0, 0.45);
+    }
+
+    .neon-text-glow {
+      text-shadow: 0 0 20px rgba(207, 255, 0, 0.5);
+    }
+
+    .accent-text {
+      color: #CFFF00;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    .line-accent::after {
+      content: '';
+      display: block;
+      width: 64px;
+      height: 3px;
+      background: #CFFF00;
+      margin-top: 12px;
+    }
+
+    .line-accent-center::after {
+      content: '';
+      display: block;
+      width: 64px;
+      height: 3px;
+      background: #CFFF00;
+      margin: 12px auto 0;
+    }
+
+    #mobile-menu {
+      display: none;
+    }
+
+    #mobile-menu.open {
+      display: block;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .stat-number {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .img-overlay::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(18, 20, 8, 0.95) 0%, rgba(18, 20, 8, 0.4) 50%, transparent 100%);
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 999;
+      width: 58px;
+      height: 58px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 28px rgba(37, 211, 102, 0.65);
+    }
+
+    .sep-lime {
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #CFFF00, transparent);
+      opacity: 0.35;
+    }
+
+    .pkg-featured {
+      border: 2px solid #CFFF00;
+      box-shadow: 0 0 30px rgba(207, 255, 0, 0.15);
+    }
+  </style>
+</head>
+
+<body
+  class="bg-background text-on-background selection:bg-primary-fixed selection:text-on-primary-fixed overflow-x-hidden">
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <nav class="fixed top-0 left-0 w-full z-50 bg-glass-fill backdrop-blur-md border-b border-glass-border shadow-lg"
+    id="navbar">
+    <div class="max-w-[1380px] mx-auto flex justify-between items-center px-5 md:px-6 h-20">
+      <a href="#home" class="flex items-center">
+        <img src="https://i.ibb.co.com/1GKxH4jg/Bondhon-Holidays-removebg-preview.png" alt="Bondhon Holidays Logo"
+          class="h-[80px] w-auto object-contain" style="filter: none;" onerror="this.style.display='none'" />
+      </a>
+      <div class="hidden md:flex items-center gap-7">
+        <a href="#home" class="text-primary-fixed font-bold border-b-2 border-primary-fixed pb-0.5 text-base">Home</a>
+        <a href="#packages"
+          class="text-on-surface-variant hover:text-primary-fixed transition-colors text-base font-medium">Packages</a>
+        <a href="#services"
+          class="text-on-surface-variant hover:text-primary-fixed transition-colors text-base font-medium">Services</a>
+        <a href="#about"
+          class="text-on-surface-variant hover:text-primary-fixed transition-colors text-base font-medium">About</a>
+        <a href="#destinations"
+          class="text-on-surface-variant hover:text-primary-fixed transition-colors text-base font-medium">Destinations</a>
+        <a href="#contact"
+          class="text-on-surface-variant hover:text-primary-fixed transition-colors text-base font-medium">Contact</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="#packages"
+          class="bg-primary-fixed text-on-primary-fixed px-6 py-3 rounded-full font-bold text-base hover:brightness-110 transition-all duration-300 active:scale-95 shadow-md neon-glow hidden sm:block">
+          Book Now
+        </a>
+        <button id="menu-toggle" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Toggle menu">
+          <span class="w-6 h-0.5 bg-on-surface block transition-all"></span>
+          <span class="w-6 h-0.5 bg-on-surface block transition-all"></span>
+          <span class="w-6 h-0.5 bg-on-surface block transition-all"></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="md:hidden bg-surface-container border-t border-glass-border px-5 pb-6 pt-4">
+      <div class="flex flex-col gap-4">
+        <a href="#home" class="text-primary-fixed font-bold text-sm">Home</a>
+        <a href="#packages" class="text-on-surface-variant text-sm font-medium">Packages</a>
+        <a href="#services" class="text-on-surface-variant text-sm font-medium">Services</a>
+        <a href="#about" class="text-on-surface-variant text-sm font-medium">About</a>
+        <a href="#destinations" class="text-on-surface-variant text-sm font-medium">Destinations</a>
+        <a href="#contact" class="text-on-surface-variant text-sm font-medium">Contact</a>
+        <a href="#packages"
+          class="bg-primary-fixed text-on-primary-fixed px-6 py-3 rounded-full font-bold text-sm text-center mt-2">Book
+          Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ============================================================
+         SECTION 1 — HERO
+    ============================================================ -->
+    <section class="relative min-h-screen flex items-center pt-20 overflow-hidden" id="home">
+      <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=1920&q=80"
+          alt="Pakistan northern mountains landscape" class="w-full h-full object-cover"
+          onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=80'" />
+        <div class="absolute inset-0 bg-gradient-to-r from-background via-background/55 to-background/20"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-background/40 via-transparent to-transparent"></div>
+      </div>
+
+      <div
+        class="max-w-[1280px] mx-auto px-5 md:px-6 relative z-10 grid md:grid-cols-2 gap-10 lg:gap-16 items-center w-full py-16 md:py-24">
+        <!-- Left: Hero Text -->
+        <div class="space-y-6">
+          <span
+            class="inline-flex items-center gap-2 bg-primary-fixed/10 border border-primary-fixed/30 text-primary-fixed text-xs font-bold uppercase tracking-[0.15em] px-4 py-2 rounded-full">
+            <span class="w-2 h-2 bg-primary-fixed rounded-full animate-pulse"></span>
+            Pakistan Tour — Special Budget Deal!
+          </span>
+          <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight"
+            style="font-family:'Playfair Display',serif;">
+            Explore the World<br />with <span class="accent-text italic">Bondhon</span><br />Holidays
+          </h1>
+          <p class="text-gray-300 text-lg max-w-lg leading-relaxed">
+            Lose yourself in nature's beauty — from Pakistan's majestic mountains to the sacred lands of Makkah &amp;
+            Madinah.
+            At <span class="text-primary-fixed font-bold">Bondhon Holidays</span>, we craft unforgettable journeys at
+            prices that
+            fit your budget.
+          </p>
+          <div class="flex flex-wrap gap-4 pt-2">
+            <a href="#packages"
+              class="bg-primary-fixed text-on-primary-fixed px-8 py-4 rounded-lg font-bold text-base hover:brightness-110 transition shadow-lg active:scale-95 neon-glow">
+              Explore Packages
+            </a>
+            <a href="https://wa.me/8801677019000" target="_blank"
+              class="border border-primary-fixed text-primary-fixed px-8 py-4 rounded-lg font-bold text-base hover:bg-primary-fixed hover:text-on-primary-fixed transition flex items-center gap-2">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+              </svg>
+              WhatsApp Us
+            </a>
+          </div>
+          <div class="flex flex-wrap gap-6 pt-2 text-xs text-on-surface-variant">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary-fixed text-base"
+                style="font-variation-settings:'FILL' 1;">verified</span>
+              Trusted Travel Partner
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary-fixed text-base"
+                style="font-variation-settings:'FILL' 1;">security</span>
+              Safe &amp; Secure Travel
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-primary-fixed text-base"
+                style="font-variation-settings:'FILL' 1;">support_agent</span>
+              24/7 Support Available
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Quick Booking Card -->
+        <div class="glass-card p-8 rounded-2xl shadow-2xl border border-[#CFFF00]/30">
+          <h3 class="text-3xl font-bold mb-1 text-white text-center" style="font-family:'Playfair Display',serif;">
+            Quick <span class="accent-text italic">Booking</span>
+          </h3>
+          <p class="text-center text-xs text-on-surface-variant mb-6 tracking-wide">Seats are limited — reserve yours
+            today</p>
+          <div class="space-y-4">
+            <div>
+              <label class="block text-[10px] uppercase tracking-widest text-gray-400 mb-2 ml-1">Full Name</label>
+              <input
+                class="w-full bg-white/5 border border-white/10 rounded-lg p-3 outline-none focus:border-primary-fixed text-white transition-all text-sm"
+                placeholder="Your Full Name" type="text" />
+            </div>
+            <div>
+              <label class="block text-[10px] uppercase tracking-widest text-gray-400 mb-2 ml-1">Phone /
+                WhatsApp</label>
+              <input
+                class="w-full bg-white/5 border border-white/10 rounded-lg p-3 outline-none focus:border-primary-fixed text-white transition-all text-sm"
+                placeholder="+880 1677-019000" type="tel" />
+            </div>
+            <div>
+              <label class="block text-[10px] uppercase tracking-widest text-gray-400 mb-2 ml-1">Choose Package</label>
+              <select
+                class="w-full bg-surface border border-white/10 rounded-lg p-3 outline-none focus:border-primary-fixed text-gray-300 transition-all cursor-pointer text-sm">
+                <option class="bg-background">Pakistan Tour — Budget Friendly Package</option>
+                <option class="bg-background">Post-Hajj Umrah Package — 12 Days</option>
+                <option class="bg-background">Custom International Tour</option>
+                <option class="bg-background">Domestic Bangladesh Tour</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-[10px] uppercase tracking-widest text-gray-400 mb-2 ml-1">Traveler Type</label>
+              <select
+                class="w-full bg-surface border border-white/10 rounded-lg p-3 outline-none focus:border-primary-fixed text-gray-300 transition-all cursor-pointer text-sm">
+                <option class="bg-background">Individual Traveler</option>
+                <option class="bg-background">Couple Package</option>
+                <option class="bg-background">Group / Family Package</option>
+              </select>
+            </div>
+            <a href="https://wa.me/8801677019000?text=Hi%20Bondhon%20Holidays%2C%20I%20want%20to%20book%20a%20tour"
+              target="_blank"
+              class="w-full bg-primary-fixed text-on-primary-fixed py-4 rounded-lg font-bold text-base hover:brightness-110 transition mt-2 shadow-xl active:scale-95 flex items-center justify-center gap-2">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+              </svg>
+              Book via WhatsApp Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 2 — STATS / TRUST BAR
+    ============================================================ -->
+    <section class="py-16 px-5 md:px-6 bg-surface-container-lowest">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div class="text-center fade-up">
+            <div class="text-5xl font-black accent-text stat-number">1000+</div>
+            <div class="text-on-surface-variant text-sm mt-2 uppercase tracking-widest font-semibold">Happy Travelers
+            </div>
+          </div>
+          <div class="text-center fade-up">
+            <div class="text-5xl font-black accent-text stat-number">30+</div>
+            <div class="text-on-surface-variant text-sm mt-2 uppercase tracking-widest font-semibold">Destinations</div>
+          </div>
+          <div class="text-center fade-up">
+            <div class="text-5xl font-black accent-text stat-number">24/7</div>
+            <div class="text-on-surface-variant text-sm mt-2 uppercase tracking-widest font-semibold">Customer Support
+            </div>
+          </div>
+          <div class="text-center fade-up">
+            <div class="text-5xl font-black accent-text stat-number">100%</div>
+            <div class="text-on-surface-variant text-sm mt-2 uppercase tracking-widest font-semibold">Trusted Service
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 3 — TOUR PACKAGES
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6 bg-surface-container" id="packages">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="text-center mb-16 fade-up">
+          <span class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em]">Budget-Friendly — Limited Seats
+            Available</span>
+          <h2 class="text-4xl md:text-5xl font-bold mt-3 line-accent-center"
+            style="font-family:'Playfair Display',serif;">Our Tour Packages</h2>
+          <p class="text-on-surface-variant mt-5 max-w-xl mx-auto">All-inclusive packages with return air ticket, hotel
+            stay, daily breakfast, airport transfer &amp; city tour. Book now before seats fill up!</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- Pakistan Tour -->
+          <div
+            class="glass-card pkg-featured rounded-2xl overflow-hidden transition-all duration-500 group flex flex-col relative">
+            <div
+              class="absolute top-0 left-0 right-0 bg-primary-fixed text-on-primary-fixed text-center text-[10px] font-black uppercase tracking-widest py-2 z-10">
+              ⭐ Most Popular
+            </div>
+            <div class="relative h-56 overflow-hidden mt-8">
+              <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80"
+                alt="Pakistan Skardu mountains landscape"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-80 group-hover:opacity-100"
+                onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80'" />
+              <div class="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent"></div>
+              <div
+                class="absolute top-3 left-3 bg-primary-fixed text-on-primary-fixed px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">
+                Multi-Day</div>
+              <div class="absolute bottom-3 left-4 text-xs font-bold text-white">Karachi · Lahore · Islamabad · Skardu
+              </div>
+            </div>
+            <div class="p-6 flex-grow flex flex-col">
+              <h3 class="font-bold text-xl mb-1">Pakistan Tour Package</h3>
+              <div class="flex items-end gap-2 my-2">
+                <div class="text-3xl font-black accent-text" style="font-family:'Playfair Display',serif;">Budget</div>
+                <span class="text-xs text-on-surface-variant mb-1">Friendly Price</span>
+              </div>
+              <div class="text-xs text-primary-fixed font-semibold mb-3">Amazing Deal — Call for Price</div>
+              <ul class="text-xs text-on-surface-variant space-y-2 flex-grow mb-5">
+                <li class="flex items-center gap-2"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">flight</span>Return air ticket included
+                </li>
+                <li class="flex items-center gap-2"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">hotel</span>Hotel stay included</li>
+                <li class="flex items-center gap-2"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">restaurant</span>Daily breakfast</li>
+                <li class="flex items-center gap-2"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">directions_car</span>Airport transfer
+                  &amp; city tour</li>
+              </ul>
+              <a href="https://wa.me/8801677019000?text=Hi%20Bondhon%20Holidays%2C%20I%27m%20interested%20in%20the%20Pakistan%20Tour%20Package"
+                target="_blank"
+                class="w-full bg-primary-fixed text-on-primary-fixed py-3 rounded-lg font-bold text-sm hover:brightness-110 transition text-center neon-glow">
+                Book Pakistan Tour
+              </a>
+            </div>
+          </div>
+
+          <!-- Umrah Package -->
+          <div
+            class="glass-card rounded-2xl overflow-hidden hover:border-primary-fixed transition-all duration-500 group flex flex-col">
+            <div class="relative h-56 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1720549973451-018d3623b55a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fEhhamolMjBVbXJhaCUyMFBhY2thZ2V8ZW58MHx8MHx8fDA%3D"
+                alt="Makkah Kaaba Umrah pilgrimage"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-80 group-hover:opacity-100"
+                onerror="this.src='https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=800&q=80'" />
+              <div class="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent"></div>
+              <div
+                class="absolute top-3 left-3 bg-primary-fixed/20 border border-primary-fixed/40 text-primary-fixed px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">
+                12 Days</div>
+              <div class="absolute bottom-3 left-4 text-xs font-bold text-white">Makkah &amp; Madinah Ziarat</div>
+            </div>
+            <div class="p-6 flex-grow flex flex-col">
+              <h3 class="font-bold text-xl mb-1">Post-Hajj Umrah Package</h3>
+              <div class="flex items-end gap-2 my-2">
+                <div class="text-3xl font-black accent-text" style="font-family:'Playfair Display',serif;">৳1,55,000
+                </div>
+                <span class="text-xs text-on-surface-variant mb-1">/ person</span>
+              </div>
+              <div class="text-xs text-primary-fixed font-semibold mb-3">Special Post-Hajj Offer — 12 Days</div>
+              <ul class="text-xs text-on-surface-variant space-y-2 flex-grow mb-5">
+                <li class="flex items-center gap-2"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">flight</span>Return air ticket</li>
+                <li class="flex items-center gap-2"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">verified_user</span>Umrah visa included
+                </li>
+                <li class="flex items-center gap-2"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">hotel</span>Makkah &amp; Madinah hotels
+                </li>
+                <li class="flex items-center gap-2"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">support_agent</span>Experienced guide
+                  &amp; 24/7 support</li>
+              </ul>
+              <a href="https://wa.me/8801677019000?text=Hi%20Bondhon%20Holidays%2C%20I%27m%20interested%20in%20the%20Umrah%20Package"
+                target="_blank"
+                class="w-full border border-primary-fixed text-primary-fixed py-3 rounded-lg font-bold text-sm hover:bg-primary-fixed hover:text-on-primary-fixed transition text-center">
+                Book Umrah Package
+              </a>
+            </div>
+          </div>
+
+          <!-- Custom Tour -->
+          <div
+            class="glass-card rounded-2xl overflow-hidden hover:border-primary-fixed transition-all duration-500 group flex flex-col">
+            <div class="relative h-56 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1488085061387-422e29b40080?w=800&q=80"
+                alt="World travel adventure nature"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 opacity-80 group-hover:opacity-100"
+                onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80'" />
+              <div class="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent"></div>
+              <div
+                class="absolute top-3 left-3 bg-primary-fixed/20 border border-primary-fixed/40 text-primary-fixed px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">
+                Custom</div>
+              <div class="absolute bottom-3 left-4 text-xs font-bold text-white">Your Dream Destination</div>
+            </div>
+            <div class="p-6 flex-grow flex flex-col">
+              <h3 class="font-bold text-xl mb-1">Custom International Tour</h3>
+              <div class="flex items-end gap-2 my-2">
+                <div class="text-3xl font-black accent-text" style="font-family:'Playfair Display',serif;">Custom</div>
+                <span class="text-xs text-on-surface-variant mb-1">Price</span>
+              </div>
+              <div class="text-xs text-primary-fixed font-semibold mb-3">Tailored Just for You</div>
+              <ul class="text-xs text-on-surface-variant space-y-2 flex-grow mb-5">
+                <li class="flex items-center gap-2"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">explore</span>Choose any destination
+                </li>
+                <li class="flex items-center gap-2"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">group</span>Individual, couple or group
+                </li>
+                <li class="flex items-center gap-2"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">calendar_month</span>Flexible travel
+                  dates</li>
+                <li class="flex items-center gap-2"><span
+                    class="material-symbols-outlined text-primary-fixed text-sm">tune</span>Fully customized itinerary
+                </li>
+              </ul>
+              <a href="https://wa.me/8801677019000?text=Hi%20Bondhon%20Holidays%2C%20I%20want%20a%20custom%20tour%20package"
+                target="_blank"
+                class="w-full border border-primary-fixed text-primary-fixed py-3 rounded-lg font-bold text-sm hover:bg-primary-fixed hover:text-on-primary-fixed transition text-center">
+                Get Custom Quote
+              </a>
+            </div>
+          </div>
+
+        </div>
+        <div class="mt-8 glass-card rounded-xl p-4 text-xs text-on-surface-variant text-center leading-relaxed">
+          <span class="material-symbols-outlined text-primary-fixed text-sm align-middle mr-1">info</span>
+          <strong class="text-on-surface">Note:</strong> All packages include professional support and guidance. Seats
+          are limited — contact us now to secure your booking!
+          <strong class="text-primary-fixed"> +880 1677-019000 &nbsp;|&nbsp; +880 1838-272668</strong>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 4 — WHAT'S INCLUDED / SERVICES
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6 bg-surface-container-lowest" id="services">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="text-center mb-16">
+          <span class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em]">Everything Covered For
+            You</span>
+          <h2 class="text-4xl md:text-5xl font-bold mt-3 line-accent-center"
+            style="font-family:'Playfair Display',serif;">What's Included in Every Package</h2>
+          <p class="text-on-surface-variant mt-5 max-w-xl mx-auto">Every Bondhon Holidays package is carefully designed
+            so you travel worry-free. From flights to food to local tours — we've got it all covered.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="glass-card rounded-2xl p-7 hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-14 h-14 bg-primary-fixed/10 border border-primary-fixed/30 rounded-xl flex items-center justify-center mb-5 group-hover:bg-primary-fixed group-hover:border-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-3xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">flight</span>
+            </div>
+            <h3 class="font-bold text-lg mb-2">Return Air Ticket</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">All packages include a return air ticket from
+              Dhaka to your destination and back. No separate booking hassle — everything is arranged by us.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-7 hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-14 h-14 bg-primary-fixed/10 border border-primary-fixed/30 rounded-xl flex items-center justify-center mb-5 group-hover:bg-primary-fixed group-hover:border-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-3xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">hotel</span>
+            </div>
+            <h3 class="font-bold text-lg mb-2">Hotel Accommodation</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Comfortable and well-located hotel stays are
+              fully arranged. Rest easy after a full day of exploration — your accommodation is taken care of.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-7 hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-14 h-14 bg-primary-fixed/10 border border-primary-fixed/30 rounded-xl flex items-center justify-center mb-5 group-hover:bg-primary-fixed group-hover:border-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-3xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">restaurant</span>
+            </div>
+            <h3 class="font-bold text-lg mb-2">Daily Breakfast</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Daily breakfast is included in all packages.
+              Selected packages also include full meal plans — so you never have to worry about food costs.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-7 hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-14 h-14 bg-primary-fixed/10 border border-primary-fixed/30 rounded-xl flex items-center justify-center mb-5 group-hover:bg-primary-fixed group-hover:border-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-3xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">directions_car</span>
+            </div>
+            <h3 class="font-bold text-lg mb-2">Airport Transfer</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Comfortable airport pickup and drop-off is
+              included. You'll be greeted on arrival and transferred smoothly to your hotel without any stress.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-7 hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-14 h-14 bg-primary-fixed/10 border border-primary-fixed/30 rounded-xl flex items-center justify-center mb-5 group-hover:bg-primary-fixed group-hover:border-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-3xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">map</span>
+            </div>
+            <h3 class="font-bold text-lg mb-2">City Tour &amp; Sightseeing</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Guided city tours to the most iconic spots,
+              historical landmarks, and scenic viewpoints — included in your package so you don't miss a thing.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-7 hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-14 h-14 bg-primary-fixed/10 border border-primary-fixed/30 rounded-xl flex items-center justify-center mb-5 group-hover:bg-primary-fixed group-hover:border-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-3xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">support_agent</span>
+            </div>
+            <h3 class="font-bold text-lg mb-2">24/7 Expert Support</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Our experienced team is with you every step of
+              the way. From pre-departure guidance to on-trip assistance — Bondhon Holidays never leaves you alone.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 5 — WHY CHOOSE BONDHON HOLIDAYS
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6" id="about">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
+          <div class="space-y-7">
+            <span class="text-primary-fixed font-bold tracking-[0.2em] uppercase text-xs">Why Travel with Us</span>
+            <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight line-accent"
+              style="font-family:'Playfair Display',serif;">Why Choose Bondhon Holidays?</h2>
+            <p class="text-on-surface-variant text-base leading-relaxed">
+              At Bondhon Holidays, we don't just organize tours — we create safe, memorable, and spiritually enriching
+              experiences for every traveler. Based in Dhaka, our team is built on trust, transparency, and genuine care
+              for our clients.
+            </p>
+            <p class="text-on-surface-variant text-base leading-relaxed">
+              Whether you dream of exploring Pakistan's breathtaking northern mountains, performing Umrah in the sacred
+              lands of Makkah and Madinah, or escaping into nature — Bondhon Holidays makes it a reality at prices that
+              truly fit your budget.
+            </p>
+            <ul class="space-y-4">
+              <li class="flex items-center gap-4 text-white font-semibold text-sm">
+                <span
+                  class="w-7 h-7 bg-primary-fixed rounded-full flex items-center justify-center text-on-primary-fixed text-xs shrink-0">✓</span>
+                Budget-Friendly Packages — Great Value for Money
+              </li>
+              <li class="flex items-center gap-4 text-white font-semibold text-sm">
+                <span
+                  class="w-7 h-7 bg-primary-fixed rounded-full flex items-center justify-center text-on-primary-fixed text-xs shrink-0">✓</span>
+                Trusted by 1000+ Happy Travelers
+              </li>
+              <li class="flex items-center gap-4 text-white font-semibold text-sm">
+                <span
+                  class="w-7 h-7 bg-primary-fixed rounded-full flex items-center justify-center text-on-primary-fixed text-xs shrink-0">✓</span>
+                24/7 Customer Support — Always Here for You
+              </li>
+              <li class="flex items-center gap-4 text-white font-semibold text-sm">
+                <span
+                  class="w-7 h-7 bg-primary-fixed rounded-full flex items-center justify-center text-on-primary-fixed text-xs shrink-0">✓</span>
+                Experienced Guides &amp; Hassle-Free Travel
+              </li>
+            </ul>
+            <div class="pt-2">
+              <a href="https://wa.me/8801677019000" target="_blank"
+                class="bg-primary-fixed text-on-primary-fixed px-10 py-4 rounded-full font-bold text-base hover:brightness-110 transition-all active:scale-95 neon-glow inline-block">
+                Talk to Our Team
+              </a>
+            </div>
+          </div>
+          <div class="relative group">
+            <img
+              src="https://scontent.fjsr11-1.fna.fbcdn.net/v/t39.30808-6/694970815_122132693955190137_5111068330119962075_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeGHiuCnoZECmVMfLMfZgEcSAcbbJXfjjRgBxtsld-ONGKH24KGJI1_HkNHNaqPL0tx_BXljU8Cl3X4yCGOHtf5-&_nc_ohc=zd_5udQQzxYQ7kNvwHJpxmx&_nc_oc=AdrZPbacLbz4iM5ZopcmvNjK_iKBk0w8FIS8TxgeFgvZe4eSPkqXhWDFOjfgSeNduiA&_nc_zt=23&_nc_ht=scontent.fjsr11-1.fna&_nc_gid=SGfQNsKVLyiBf61b7Ng9Sg&_nc_ss=7b2a8&oh=00_Af5PCveA9qSelPGnz0STkNRweFvKiDlOUd_L-Zd4eR1KVg&oe=6A13153B"
+              alt="Happy travelers enjoying nature adventure"
+              class="rounded-3xl relative z-10 border border-[#CAFD00]/10 shadow-xl w-full object-cover aspect-[4/3] transition-all duration-500 group-hover:-translate-y-1"
+              onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=900&q=80'" />
+            <div
+              class="absolute bottom-6 right-6 z-20 backdrop-blur-md bg-white/10 border border-white/20 rounded-xl p-4 shadow-xl transition-transform duration-500 group-hover:scale-105">
+              <div class="text-2xl font-black text-white" style="font-family:'Playfair Display',serif;">Bondhon</div>
+              <div class="text-xs text-zinc-300 uppercase tracking-widest">Holidays<br />Dhaka, Bangladesh</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 6 — DESTINATIONS GALLERY
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6 bg-surface-container-lowest" id="destinations">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="text-center mb-14">
+          <span class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em]">Explore Amazing
+            Destinations</span>
+          <h2 class="text-4xl md:text-5xl font-bold mt-3 line-accent-center"
+            style="font-family:'Playfair Display',serif;">Featured Destinations</h2>
+          <p class="text-on-surface-variant mt-5 max-w-lg mx-auto">From Pakistan's majestic northern mountains to the
+            sacred lands of Saudi Arabia — Bondhon Holidays takes you to the world's most breathtaking places.</p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="relative rounded-3xl overflow-hidden group aspect-[4/3]">
+            <img
+              src="https://images.unsplash.com/photo-1631037684309-903760498a39?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8bm9ydGhlcm4lMjBhcmVhcyUyMG9mJTIwcGFraXN0YW58ZW58MHx8MHx8fDA%3D"
+              alt="Skardu Pakistan mountains valleys"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+              onerror="this.src='https://images.unsplash.com/photo-1548013146-72479768bada?w=1200&q=80'" />
+            <div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-8 z-10">
+              <div class="text-primary-fixed text-xs font-bold uppercase tracking-widest mb-2">Pakistan Northern Areas
+              </div>
+              <h3 class="text-3xl font-bold mb-3" style="font-family:'Playfair Display',serif;">Skardu &amp; the Mighty
+                Karakoram</h3>
+              <p class="text-gray-300 text-sm leading-relaxed max-w-sm">Experience the awe-inspiring beauty of
+                Pakistan's northern areas — towering peaks, crystal-clear lakes, and valleys that take your breath away.
+              </p>
+              <div class="flex flex-wrap gap-3 mt-4">
+                <span class="glass-card-white px-3 py-1.5 rounded-full text-xs text-white font-medium">Skardu</span>
+                <span class="glass-card-white px-3 py-1.5 rounded-full text-xs text-white font-medium">K2 Base</span>
+                <span class="glass-card-white px-3 py-1.5 rounded-full text-xs text-white font-medium">Shangrila</span>
+              </div>
+            </div>
+          </div>
+          <div class="relative rounded-3xl overflow-hidden group aspect-[4/3]">
+            <img
+              src="https://media.istockphoto.com/id/149121279/photo/muslim-pilgrims-circumambulate-the-kaaba-at-dawn.webp?a=1&b=1&s=612x612&w=0&k=20&c=QOHoN6Amr48a3IqO-qkuhPGmAj8p4E-8lHxZLqtnIvo="
+              alt="Makkah Kaaba holy mosque Umrah"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+              onerror="this.src='https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=1200&q=80'" />
+            <div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-8 z-10">
+              <div class="text-primary-fixed text-xs font-bold uppercase tracking-widest mb-2">Saudi Arabia · Umrah
+              </div>
+              <h3 class="text-3xl font-bold mb-3" style="font-family:'Playfair Display',serif;">Makkah &amp; Madinah
+              </h3>
+              <p class="text-gray-300 text-sm leading-relaxed max-w-sm">Perform Umrah in the most sacred places on
+                earth. Let Bondhon Holidays handle every detail so you can focus on your spiritual journey.</p>
+              <div class="flex flex-wrap gap-3 mt-4">
+                <span class="glass-card-white px-3 py-1.5 rounded-full text-xs text-white font-medium">Makkah</span>
+                <span class="glass-card-white px-3 py-1.5 rounded-full text-xs text-white font-medium">Madinah</span>
+                <span class="glass-card-white px-3 py-1.5 rounded-full text-xs text-white font-medium">Ziarat</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6 mt-6">
+          <div class="relative rounded-3xl overflow-hidden group aspect-[4/3]">
+            <img
+              src="https://images.unsplash.com/photo-1663689170645-53da80654674?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8UGFraXN0YW4lMjAlQzIlQjclMjBMYWhvcmUlMjAlMjYlMjBJc2xhbWFiYWR8ZW58MHx8MHx8fDA%3D"
+              alt="Lahore Pakistan historical monument"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+              onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=80'" />
+            <div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-8 z-10">
+              <div class="text-primary-fixed text-xs font-bold uppercase tracking-widest mb-2">Pakistan · Lahore &amp;
+                Islamabad</div>
+              <h3 class="text-3xl font-bold mb-3" style="font-family:'Playfair Display',serif;">History &amp; Culture
+              </h3>
+              <p class="text-gray-300 text-sm leading-relaxed max-w-sm">Explore the rich Mughal heritage of Lahore, the
+                modern capital Islamabad, and the vibrant coastal city of Karachi — all in one incredible tour.</p>
+              <div class="flex flex-wrap gap-3 mt-4">
+                <span class="glass-card-white px-3 py-1.5 rounded-full text-xs text-white font-medium">Lahore
+                  Fort</span>
+                <span class="glass-card-white px-3 py-1.5 rounded-full text-xs text-white font-medium">Islamabad</span>
+                <span class="glass-card-white px-3 py-1.5 rounded-full text-xs text-white font-medium">Karachi</span>
+              </div>
+            </div>
+          </div>
+          <div class="relative rounded-3xl overflow-hidden group aspect-[4/3]">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1697730099782-c1d76da2a41e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8ODF8fGJhbmdsYWRlc2hpJTIwdHJhdmVsbGluZyUyMHBsYWNlfGVufDB8fDB8fHww"
+              alt="Nature escape lush green forest travel"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+              onerror="this.src='https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=80'" />
+            <div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-8 z-10">
+              <div class="text-primary-fixed text-xs font-bold uppercase tracking-widest mb-2">Refresh Your Soul</div>
+              <h3 class="text-3xl font-bold mb-3" style="font-family:'Playfair Display',serif;">Escape to Nature</h3>
+              <p class="text-gray-300 text-sm leading-relaxed max-w-sm">Forget the hustle of daily life and find peace
+                in nature's embrace. Green hills, blue skies, and fresh air await to rejuvenate your mind and spirit.
+              </p>
+              <div class="flex flex-wrap gap-3 mt-4">
+                <span class="glass-card-white px-3 py-1.5 rounded-full text-xs text-white font-medium">Nature</span>
+                <span class="glass-card-white px-3 py-1.5 rounded-full text-xs text-white font-medium">Peaceful</span>
+                <span class="glass-card-white px-3 py-1.5 rounded-full text-xs text-white font-medium">Refresh</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 7 — TOUR TYPES
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="text-center mb-14">
+          <span class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em]">Tailored for Every
+            Traveler</span>
+          <h2 class="text-4xl md:text-5xl font-bold mt-3 line-accent-center"
+            style="font-family:'Playfair Display',serif;">We Organize Every Kind of Tour</h2>
+          <p class="text-on-surface-variant mt-5 max-w-lg mx-auto">Whether you're traveling solo, with family, or
+            seeking a spiritual journey — Bondhon Holidays has a custom plan perfectly designed for you.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div
+            class="glass-card rounded-2xl p-7 text-center hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-16 h-16 bg-primary-fixed/10 border border-primary-fixed/30 rounded-2xl flex items-center justify-center mb-5 mx-auto group-hover:bg-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-4xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">flight_takeoff</span>
+            </div>
+            <h3 class="font-bold text-lg mb-3">International Tour</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Explore Pakistan, Saudi Arabia, and beyond. We
+              handle visas, flights, hotels, and transfers — everything for a seamless international experience.</p>
+          </div>
+          <div
+            class="glass-card rounded-2xl p-7 text-center hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-16 h-16 bg-primary-fixed/10 border border-primary-fixed/30 rounded-2xl flex items-center justify-center mb-5 mx-auto group-hover:bg-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-4xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">mosque</span>
+            </div>
+            <h3 class="font-bold text-lg mb-3">Umrah &amp; Hajj</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Spiritually enriching Umrah and Hajj packages
+              with experienced guides, luxury accommodation in Makkah &amp; Madinah, and 24/7 support.</p>
+          </div>
+          <div
+            class="glass-card rounded-2xl p-7 text-center hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-16 h-16 bg-primary-fixed/10 border border-primary-fixed/30 rounded-2xl flex items-center justify-center mb-5 mx-auto group-hover:bg-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-4xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">family_restroom</span>
+            </div>
+            <h3 class="font-bold text-lg mb-3">Family Tour</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Safe, comfortable, and family-friendly holidays.
+              Our family packages ensure every member — children and elders alike — enjoys a wonderful time.</p>
+          </div>
+          <div
+            class="glass-card rounded-2xl p-7 text-center hover:border-primary-fixed transition-all duration-300 group fade-up">
+            <div
+              class="w-16 h-16 bg-primary-fixed/10 border border-primary-fixed/30 rounded-2xl flex items-center justify-center mb-5 mx-auto group-hover:bg-primary-fixed transition-all">
+              <span
+                class="material-symbols-outlined text-primary-fixed text-4xl group-hover:text-on-primary-fixed transition-colors"
+                style="font-variation-settings:'FILL' 1;">tune</span>
+            </div>
+            <h3 class="font-bold text-lg mb-3">Customized Tour</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed">Have a specific destination, date, or group size
+              in mind? We build fully customized tour packages to any destination, just for you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 8 — HOW TO BOOK
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6 bg-surface-container-lowest">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="text-center mb-14">
+          <span class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em]">Easy &amp; Fast</span>
+          <h2 class="text-4xl md:text-5xl font-bold mt-3 line-accent-center"
+            style="font-family:'Playfair Display',serif;">How to Book Your Tour</h2>
+          <p class="text-on-surface-variant mt-5 max-w-lg mx-auto">Booking with Bondhon Holidays is simple, fast, and
+            completely secure. Follow these 4 easy steps and your adventure is ready to begin.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="glass-card rounded-2xl p-7 text-center relative fade-up">
+            <div class="relative z-10 flex flex-col items-center">
+              <div
+                class="w-20 h-20 rounded-full bg-surface border-4 border-primary-fixed flex items-center justify-center text-primary-fixed mb-5 shadow-xl">
+                <span class="material-symbols-outlined text-3xl"
+                  style="font-variation-settings:'FILL' 1;">explore</span>
+              </div>
+              <div class="text-primary-fixed font-black text-xs uppercase tracking-widest mb-1">Step 01</div>
+              <h4 class="font-bold text-xl mb-2">Choose Package</h4>
+              <p class="text-sm text-on-surface-variant">Browse our available tour and Umrah packages, pick your
+                preferred destination, and check the inclusions and departure details.</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl p-7 text-center relative fade-up">
+            <div class="relative z-10 flex flex-col items-center">
+              <div
+                class="w-20 h-20 rounded-full bg-surface border-4 border-primary-fixed flex items-center justify-center text-primary-fixed mb-5 shadow-xl">
+                <span class="material-symbols-outlined text-3xl" style="font-variation-settings:'FILL' 1;">chat</span>
+              </div>
+              <div class="text-primary-fixed font-black text-xs uppercase tracking-widest mb-1">Step 02</div>
+              <h4 class="font-bold text-xl mb-2">Contact Us</h4>
+              <p class="text-sm text-on-surface-variant">Call or WhatsApp us at +880 1677-019000 or +880 1838-272668.
+                Our team will share full tour details, itinerary, and booking info.</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl p-7 text-center relative fade-up">
+            <div class="relative z-10 flex flex-col items-center">
+              <div
+                class="w-20 h-20 rounded-full bg-surface border-4 border-primary-fixed flex items-center justify-center text-primary-fixed mb-5 shadow-xl">
+                <span class="material-symbols-outlined text-3xl"
+                  style="font-variation-settings:'FILL' 1;">payments</span>
+              </div>
+              <div class="text-primary-fixed font-black text-xs uppercase tracking-widest mb-1">Step 03</div>
+              <h4 class="font-bold text-xl mb-2">Confirm Booking</h4>
+              <p class="text-sm text-on-surface-variant">Pay the booking amount to confirm your seat. Our team will send
+                you a confirmation and all pre-departure details promptly.</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl p-7 text-center relative fade-up">
+            <div class="relative z-10 flex flex-col items-center">
+              <div
+                class="w-20 h-20 rounded-full bg-surface border-4 border-primary-fixed flex items-center justify-center text-primary-fixed mb-5 shadow-xl">
+                <span class="material-symbols-outlined text-3xl"
+                  style="font-variation-settings:'FILL' 1;">backpack</span>
+              </div>
+              <div class="text-primary-fixed font-black text-xs uppercase tracking-widest mb-1">Step 04</div>
+              <h4 class="font-bold text-xl mb-2">Pack &amp; Travel!</h4>
+              <p class="text-sm text-on-surface-variant">Show up at the departure point on time, meet your fellow
+                travelers, and let Bondhon Holidays take care of everything else. Just enjoy!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 9 — TRUST & POLICIES
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="grid md:grid-cols-2 gap-10 lg:gap-16 items-start">
+          <div>
+            <span class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em]">Full Transparency</span>
+            <h2 class="text-4xl md:text-5xl font-bold mt-3 mb-6 line-accent"
+              style="font-family:'Playfair Display',serif;">Our Tour Policies &amp; Guarantees</h2>
+            <p class="text-on-surface-variant mb-8 leading-relaxed">We believe in complete honesty with every traveler.
+              Here's what you can always expect when you travel with Bondhon Holidays.</p>
+            <div class="space-y-4">
+              <div class="flex items-start gap-4 glass-card p-4 rounded-xl">
+                <span class="material-symbols-outlined text-primary-fixed text-xl mt-0.5 shrink-0"
+                  style="font-variation-settings:'FILL' 1;">price_check</span>
+                <div>
+                  <div class="font-bold text-sm text-white mb-1">Transparent Pricing</div>
+                  <p class="text-on-surface-variant text-xs leading-relaxed">The price you see is what you pay. We
+                    clearly communicate everything included in your package upfront — no surprises, no hidden fees at
+                    any stage.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4 glass-card p-4 rounded-xl">
+                <span class="material-symbols-outlined text-primary-fixed text-xl mt-0.5 shrink-0"
+                  style="font-variation-settings:'FILL' 1;">verified_user</span>
+                <div>
+                  <div class="font-bold text-sm text-white mb-1">Visa &amp; Documentation Support</div>
+                  <p class="text-on-surface-variant text-xs leading-relaxed">We handle all visa applications and
+                    necessary documentation for Pakistan and Umrah packages, making your journey completely hassle-free
+                    from day one.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4 glass-card p-4 rounded-xl">
+                <span class="material-symbols-outlined text-primary-fixed text-xl mt-0.5 shrink-0"
+                  style="font-variation-settings:'FILL' 1;">groups</span>
+                <div>
+                  <div class="font-bold text-sm text-white mb-1">Safe for Women &amp; Families</div>
+                  <p class="text-on-surface-variant text-xs leading-relaxed">Safety is our top priority. Women and
+                    families can travel with Bondhon Holidays with complete peace of mind — we ensure a secure,
+                    comfortable environment throughout.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="space-y-4">
+            <div class="flex items-start gap-4 glass-card p-4 rounded-xl">
+              <span class="material-symbols-outlined text-primary-fixed text-xl mt-0.5 shrink-0"
+                style="font-variation-settings:'FILL' 1;">support_agent</span>
+              <div>
+                <div class="font-bold text-sm text-white mb-1">24/7 Customer Support</div>
+                <p class="text-on-surface-variant text-xs leading-relaxed">We are available around the clock — before,
+                  during, and after your trip. Call us at any hour and our team will be ready to assist you with
+                  anything you need.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4 glass-card p-4 rounded-xl">
+              <span class="material-symbols-outlined text-primary-fixed text-xl mt-0.5 shrink-0"
+                style="font-variation-settings:'FILL' 1;">flight</span>
+              <div>
+                <div class="font-bold text-sm text-white mb-1">All-Inclusive Packages</div>
+                <p class="text-on-surface-variant text-xs leading-relaxed">Air ticket, visa, hotel, meals, transfers,
+                  and guided tours — everything is bundled into one price. You focus on enjoying; we handle all the
+                  logistics.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4 glass-card p-4 rounded-xl">
+              <span class="material-symbols-outlined text-primary-fixed text-xl mt-0.5 shrink-0"
+                style="font-variation-settings:'FILL' 1;">stars</span>
+              <div>
+                <div class="font-bold text-sm text-white mb-1">Experienced &amp; Trusted Team</div>
+                <p class="text-on-surface-variant text-xs leading-relaxed">Our team has years of experience in
+                  international travel and Umrah services. We are passionate about delivering flawless, memorable
+                  journeys for every client.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4 glass-card p-4 rounded-xl">
+              <span class="material-symbols-outlined text-primary-fixed text-xl mt-0.5 shrink-0"
+                style="font-variation-settings:'FILL' 1;">warning</span>
+              <div>
+                <div class="font-bold text-sm text-white mb-1">Book Early — Seats Are Limited</div>
+                <p class="text-on-surface-variant text-xs leading-relaxed">Our packages fill up quickly. Once seats are
+                  full, we cannot accommodate more travelers. Contact us today to secure your spot before it's too late.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 10 — TESTIMONIALS
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6 bg-surface-container-lowest" id="testimonials">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="text-center mb-14 fade-up">
+          <span class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em]">Real Travelers, Real
+            Reviews</span>
+          <h2 class="text-4xl md:text-5xl font-bold mt-3 line-accent-center"
+            style="font-family:'Playfair Display',serif;">What Our Travelers Say</h2>
+          <p class="text-on-surface-variant mt-5 max-w-lg mx-auto">Hundreds of satisfied travelers from across
+            Bangladesh have trusted Bondhon Holidays with their most precious journeys. Here's what they say.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="glass-card rounded-2xl p-7 fade-up">
+            <div class="flex items-center gap-1 mb-4">
+              <span class="text-primary-fixed text-lg">★★★★★</span>
+            </div>
+            <p class="text-on-surface-variant text-sm leading-relaxed mb-5">"The Pakistan tour with Bondhon Holidays was
+              a dream come true. Skardu's mountains, the people, the culture — everything was breathtaking. All
+              arrangements were perfect — flights, hotel, food. Truly a world-class experience at an amazing price!"</p>
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 rounded-full bg-primary-fixed/20 border border-primary-fixed/30 flex items-center justify-center text-primary-fixed font-bold">
+                R</div>
+              <div>
+                <div class="font-bold text-sm text-white">Rafiqul Islam</div>
+                <div class="text-xs text-on-surface-variant">Dhaka, Bangladesh</div>
+              </div>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl p-7 fade-up">
+            <div class="flex items-center gap-1 mb-4">
+              <span class="text-primary-fixed text-lg">★★★★★</span>
+            </div>
+            <p class="text-on-surface-variant text-sm leading-relaxed mb-5">"Performed Umrah with my parents through
+              Bondhon Holidays after Hajj. The 12-day package was well organized — experienced guides, comfortable
+              hotels in Makkah and Madinah. The team was available 24/7 and handled every challenge with grace. Highly
+              recommended!"</p>
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 rounded-full bg-primary-fixed/20 border border-primary-fixed/30 flex items-center justify-center text-primary-fixed font-bold">
+                F</div>
+              <div>
+                <div class="font-bold text-sm text-white">Fatema &amp; Family</div>
+                <div class="text-xs text-on-surface-variant">Chittagong, Bangladesh</div>
+              </div>
+            </div>
+          </div>
+          <div class="glass-card rounded-2xl p-7 fade-up">
+            <div class="flex items-center gap-1 mb-4">
+              <span class="text-primary-fixed text-lg">★★★★★</span>
+            </div>
+            <p class="text-on-surface-variant text-sm leading-relaxed mb-5">"I was hesitant to travel abroad alone as a
+              woman, but Bondhon Holidays made me feel safe every step of the way. The Pakistan tour was incredible —
+              professionally organized, budget-friendly, and genuinely unforgettable. I'm already planning my next trip
+              with them!"</p>
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 rounded-full bg-primary-fixed/20 border border-primary-fixed/30 flex items-center justify-center text-primary-fixed font-bold">
+                N</div>
+              <div>
+                <div class="font-bold text-sm text-white">Nasrin Sultana</div>
+                <div class="text-xs text-on-surface-variant">Sylhet, Bangladesh</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 11 — NATURE / INSPIRATION BANNER
+    ============================================================ -->
+    <section class="relative py-32 px-5 md:px-6 overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img
+          src="https://scontent.fjsr11-1.fna.fbcdn.net/v/t39.30808-6/628719478_122116787031190137_8700813473012863805_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHByMQUIkBPX3BVK8gVMoTooCJkA60NWkigImQDrQ1aSHgaWY-t8NUSaPLyCoG5CBVYsPwJxzLPd7rGx7-sBOco&_nc_ohc=meFma8Fw65cQ7kNvwEwfKUb&_nc_oc=Ado3XkRORrDnHiKwG28BBIEInJx1lbbz4OsfP2xcuoJMueg1OBGsk7DNPG_7-nsaVFc&_nc_zt=23&_nc_ht=scontent.fjsr11-1.fna&_nc_gid=vVhWxBIwGJ0uyEhK3yYUPw&_nc_ss=7b2a8&oh=00_Af69AYVvSWCCVWCbLleKt2okOa9ztyFb6e8NuSDUNoyw9g&oe=6A132744"
+          alt="Nature mountain peaceful landscape" class="w-full h-full object-cover"
+          onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=80'" />
+        <div class="absolute inset-0 bg-background/75"></div>
+      </div>
+      <div class="max-w-[1280px] mx-auto relative z-10 text-center">
+        <span class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em]">Find Peace in Nature</span>
+        <h2 class="text-4xl md:text-6xl font-bold mt-4 mb-6" style="font-family:'Playfair Display',serif;">
+          Lose Yourself in<br /><span class="accent-text italic">Nature's Embrace</span>
+        </h2>
+        <p class="text-gray-300 text-lg max-w-2xl mx-auto leading-relaxed mb-8">
+          Tired of the busy city life? Escape into the beauty of nature — green mountains, blue skies, and fresh air
+          that will refresh your mind, body, and soul. A small trip can completely transform your mood and bring new
+          energy into your life.
+        </p>
+        <p class="text-on-surface-variant text-base max-w-xl mx-auto mb-10 italic">
+          "Nature teaches us simplicity, gives us peace, and brings new strength into our lives."
+        </p>
+        <div class="flex flex-wrap gap-4 justify-center">
+          <a href="#packages"
+            class="bg-primary-fixed text-on-primary-fixed px-10 py-4 rounded-full font-bold text-base hover:brightness-110 transition-all active:scale-95 neon-glow">
+            Plan Your Next Trip
+          </a>
+          <a href="https://wa.me/8801677019000" target="_blank"
+            class="border border-primary-fixed text-primary-fixed px-10 py-4 rounded-full font-bold text-base hover:bg-primary-fixed hover:text-on-primary-fixed transition">
+            Talk to Us Now
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="sep-lime"></div>
+
+    <!-- ============================================================
+         SECTION 12 — CONTACT
+    ============================================================ -->
+    <section class="py-24 px-5 md:px-6 bg-surface-container" id="contact">
+      <div class="max-w-[1280px] mx-auto">
+        <div class="text-center mb-14 fade-up">
+          <span class="text-primary-fixed font-bold text-xs uppercase tracking-[0.2em]">Get in Touch</span>
+          <h2 class="text-4xl md:text-5xl font-bold mt-3 line-accent-center"
+            style="font-family:'Playfair Display',serif;">Contact Bondhon Holidays</h2>
+          <p class="text-on-surface-variant mt-5 max-w-lg mx-auto">Ready to plan your dream journey? Reach out to us
+            anytime — our team is available 24/7 to answer your questions and book your perfect tour.</p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-10">
+          <!-- Contact Info -->
+          <div class="space-y-6 fade-up">
+            <div class="flex items-start gap-4 glass-card p-5 rounded-2xl">
+              <div
+                class="w-12 h-12 bg-primary-fixed/10 border border-primary-fixed/30 rounded-xl flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary-fixed text-2xl"
+                  style="font-variation-settings:'FILL' 1;">location_on</span>
+              </div>
+              <div>
+                <div class="text-xs uppercase tracking-widest text-gray-400 mb-1 font-bold">Office Address</div>
+                <p class="text-white font-bold text-base">The Address, Near By DMRC</p>
+                <p class="text-on-surface-variant text-sm">Dhaka, Bangladesh — 1362</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4 glass-card p-5 rounded-2xl">
+              <div
+                class="w-12 h-12 bg-primary-fixed/10 border border-primary-fixed/30 rounded-xl flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary-fixed text-2xl"
+                  style="font-variation-settings:'FILL' 1;">phone</span>
+              </div>
+              <div>
+                <div class="text-xs uppercase tracking-widest text-gray-400 mb-1 font-bold">Phone / WhatsApp (24/7)
+                </div>
+                <a href="tel:+8801677019000" class="text-primary-fixed font-bold text-base hover:underline">+880
+                  1677-019000</a>
+                <br />
+                <a href="tel:+8801838272668" class="text-primary-fixed font-bold text-base hover:underline">+880
+                  1838-272668</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-4 glass-card p-5 rounded-2xl">
+              <div
+                class="w-12 h-12 bg-primary-fixed/10 border border-primary-fixed/30 rounded-xl flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary-fixed text-2xl"
+                  style="font-variation-settings:'FILL' 1;">mail</span>
+              </div>
+              <div>
+                <div class="text-xs uppercase tracking-widest text-gray-400 mb-1 font-bold">Email Us</div>
+                <a href="mailto:bondhonholidays@gmail.com"
+                  class="text-primary-fixed font-bold text-base hover:underline">bondhonholidays@gmail.com</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-4 glass-card p-5 rounded-2xl">
+              <div
+                class="w-12 h-12 bg-[#25D366]/10 border border-[#25D366]/30 rounded-xl flex items-center justify-center shrink-0">
+                <svg class="w-6 h-6 text-[#25D366]" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+                </svg>
+              </div>
+              <div>
+                <div class="text-xs uppercase tracking-widest text-gray-400 mb-1 font-bold">WhatsApp</div>
+                <a href="https://wa.me/8801677019000" target="_blank"
+                  class="text-[#25D366] font-bold text-base hover:underline">+880 1677-019000</a>
+                <p class="text-on-surface-variant text-sm">Chat with us instantly</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="glass-card p-8 rounded-2xl fade-up">
+            <h3 class="text-2xl font-bold mb-6" style="font-family:'Playfair Display',serif;">Send Us a <span
+                class="accent-text italic">Message</span></h3>
+            <div class="space-y-4">
+              <div>
+                <label class="block text-[10px] uppercase tracking-widest text-gray-400 mb-2">Your Name</label>
+                <input
+                  class="w-full bg-white/5 border border-white/10 rounded-lg p-3 outline-none focus:border-primary-fixed text-white transition-all text-sm"
+                  placeholder="Full Name" type="text" />
+              </div>
+              <div>
+                <label class="block text-[10px] uppercase tracking-widest text-gray-400 mb-2">Phone / WhatsApp</label>
+                <input
+                  class="w-full bg-white/5 border border-white/10 rounded-lg p-3 outline-none focus:border-primary-fixed text-white transition-all text-sm"
+                  placeholder="+880 XXXX-XXXXXX" type="tel" />
+              </div>
+              <div>
+                <label class="block text-[10px] uppercase tracking-widest text-gray-400 mb-2">Tour Interest</label>
+                <select
+                  class="w-full bg-surface border border-white/10 rounded-lg p-3 outline-none focus:border-primary-fixed text-gray-300 transition-all cursor-pointer text-sm">
+                  <option class="bg-background">Pakistan Tour Package</option>
+                  <option class="bg-background">Post-Hajj Umrah Package — 12 Days</option>
+                  <option class="bg-background">Custom International Tour</option>
+                  <option class="bg-background">Domestic Bangladesh Tour</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-[10px] uppercase tracking-widest text-gray-400 mb-2">Message</label>
+                <textarea
+                  class="w-full bg-white/5 border border-white/10 rounded-lg p-3 outline-none focus:border-primary-fixed text-white transition-all text-sm resize-none"
+                  rows="3" placeholder="Tell us about your group size, preferred dates, or any questions..."></textarea>
+              </div>
+              <a href="https://wa.me/8801677019000?text=Hi%20Bondhon%20Holidays%2C%20I%20want%20to%20inquire%20about%20a%20tour"
+                target="_blank"
+                class="w-full bg-primary-fixed text-on-primary-fixed py-4 rounded-lg font-bold text-base hover:brightness-110 transition shadow-xl active:scale-95 flex items-center justify-center gap-2 mt-2">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+                </svg>
+                Send via WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="bg-surface-container-lowest border-t border-glass-border pt-16 pb-8 px-5 md:px-6">
+    <div class="max-w-[1280px] mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+        <!-- Brand -->
+        <div class="lg:col-span-1">
+          <img src="https://i.ibb.co.com/1GKxH4jg/Bondhon-Holidays-removebg-preview.png" alt="Bondhon Holidays Logo"
+            class="h-20 w-auto object-contain mb-4" onerror="this.style.display='none'" />
+          <p class="text-on-surface-variant text-sm leading-relaxed mb-5">
+            Your trusted travel partner from Dhaka, Bangladesh. Budget-friendly, safe, and unforgettable journeys to
+            Pakistan, Saudi Arabia, and beyond.
+          </p>
+          <div class="flex items-center gap-3">
+            <a href="https://www.facebook.com/bondhonholidays" target="_blank"
+              class="group w-10 h-10 rounded-full flex items-center justify-center border border-white/10 bg-white/5 hover:bg-primary-fixed transition-all">
+              <svg class="w-4 h-4 text-primary-fixed group-hover:text-on-primary-fixed" fill="currentColor"
+                viewBox="0 0 24 24">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+            </a>
+            <a href="https://wa.me/8801677019000" target="_blank"
+              class="group w-10 h-10 rounded-full flex items-center justify-center border border-white/10 bg-white/5 hover:bg-primary-fixed transition-all">
+              <svg class="w-4 h-4 text-primary-fixed group-hover:text-on-primary-fixed" fill="currentColor"
+                viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+              </svg>
+            </a>
+            <a href="https://instagram.com/" target="_blank"
+              class="group w-10 h-10 rounded-full flex items-center justify-center border border-white/10 bg-white/5 hover:bg-primary-fixed transition-all">
+              <svg class="w-4 h-4 text-primary-fixed group-hover:text-on-primary-fixed" fill="currentColor"
+                viewBox="0 0 24 24">
+                <path
+                  d="M7.75 2C4.574 2 2 4.574 2 7.75v8.5C2 19.426 4.574 22 7.75 22h8.5C19.426 22 22 19.426 22 16.25v-8.5C22 4.574 19.426 2 16.25 2h-8.5zm0 1.8h8.5a3.95 3.95 0 0 1 3.95 3.95v8.5a3.95 3.95 0 0 1-3.95 3.95h-8.5a3.95 3.95 0 0 1-3.95-3.95v-8.5A3.95 3.95 0 0 1 7.75 3.8zm9.2 1.35a1.05 1.05 0 1 0 0 2.1 1.05 1.05 0 0 0 0-2.1zM12 6.5A5.5 5.5 0 1 0 12 17.5 5.5 5.5 0 0 0 12 6.5zm0 1.8A3.7 3.7 0 1 1 8.3 12 3.7 3.7 0 0 1 12 8.3z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-xs font-bold text-white mb-7 uppercase tracking-[0.2em] border-l-4 border-primary-fixed pl-4">
+            Quick Links</h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#home"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Home</a>
+            </li>
+            <li><a href="#packages"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Tour
+                Packages</a></li>
+            <li><a href="#services"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Services</a>
+            </li>
+            <li><a href="#about"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>About
+                Us</a></li>
+            <li><a href="#destinations"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Destinations</a>
+            </li>
+            <li><a href="#contact"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Contact</a>
+            </li>
+          </ul>
+        </div>
+        <!-- Our Tours -->
+        <div>
+          <h4 class="text-xs font-bold text-white mb-7 uppercase tracking-[0.2em] border-l-4 border-primary-fixed pl-4">
+            Our Packages</h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#packages"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Pakistan
+                Tour</a></li>
+            <li><a href="#packages"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Post-Hajj
+                Umrah 12 Days</a></li>
+            <li><a href="#packages"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Family
+                Tour Packages</a></li>
+            <li><a href="#packages"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Corporate
+                Tours</a></li>
+            <li><a href="#contact"
+                class="text-gray-400 hover:text-primary-fixed transition-all flex items-center group"><span
+                  class="h-[1px] w-0 group-hover:w-4 bg-primary-fixed transition-all mr-0 group-hover:mr-3"></span>Custom
+                Tour Package</a></li>
+          </ul>
+        </div>
+        <!-- Contact -->
+        <div class="glass-card p-6 rounded-2xl">
+          <h4 class="text-xs font-black text-primary-fixed mb-5 uppercase tracking-widest">Contact Us</h4>
+          <div class="space-y-4">
+            <div class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary-fixed text-lg shrink-0 mt-0.5"
+                style="font-variation-settings:'FILL' 1;">location_on</span>
+              <p class="text-xs text-gray-300 leading-relaxed">The Address, Near By DMRC,<br />Dhaka, Bangladesh — 1362
+              </p>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-primary-fixed text-lg shrink-0"
+                style="font-variation-settings:'FILL' 1;">mail</span>
+              <a href="mailto:bondhonholidays@gmail.com"
+                class="text-xs text-gray-300 hover:text-primary-fixed transition break-all">bondhonholidays@gmail.com</a>
+            </div>
+            <div class="flex items-center gap-3">
+              <svg class="w-5 h-5 text-[#25D366] shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+              </svg>
+              <a href="https://wa.me/8801677019000" target="_blank"
+                class="text-sm text-white font-bold hover:text-[#25D366] transition">+880 1677-019000</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Bottom bar -->
+      <div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-5">
+        <p class="text-gray-500 text-xs tracking-widest uppercase">
+          © 2025 <span class="text-[#CFFF00]">Bondhon Holidays</span> — Your Trusted Travel Partner, Dhaka, Bangladesh
+        </p>
+        <div class="flex items-center gap-6">
+          <span class="text-[10px] text-gray-600 uppercase tracking-[0.3em]">Dhaka · Bangladesh</span>
+          <span class="text-[10px] text-gray-600 uppercase tracking-[0.3em]">24/7 Support</span>
+          <span class="text-[10px] text-gray-600 uppercase tracking-[0.3em]">Budget Friendly 🌿</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/8801677019000?text=Hi%20Bondhon%20Holidays%2C%20I%20want%20to%20book%20a%20tour"
+    target="_blank" class="whatsapp-float" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+    <svg width="30" height="30" fill="white" viewBox="0 0 24 24">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z" />
+    </svg>
+  </a>
+
+  <script>
+    // Mobile menu
+    const toggle = document.getElementById('menu-toggle');
+    const menu = document.getElementById('mobile-menu');
+    toggle.addEventListener('click', () => menu.classList.toggle('open'));
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+
+    // Scroll animation
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    // Navbar scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('shadow-xl', window.scrollY > 60);
+    });
+  </script>
+
+</body>
+
+</html>
